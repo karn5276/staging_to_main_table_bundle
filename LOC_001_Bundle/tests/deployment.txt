@@ -1,3 +1,5 @@
+# dev
+
 Workspace/AssetBundle/Databricks_Assets_Bundles/LOC_001_Bundle$ databricks bundle deploy --target dev
 Uploading bundle files to /Workspace/Users/pablekarn1@gmail.com/.bundle/LOC_001_Bundle/dev/files...
 Deploying resources...
@@ -6,3 +8,10 @@ Deployment complete!
 /Workspace/AssetBundle/Databricks_Assets_Bundles/LOC_001_Bundle$
 
 
+# stage
+
+/Workspace/AssetBundle/Databricks_Assets_Bundles/LOC_001_Bundle$ databricks bundle deploy --target stage
+Uploading bundle files to /Workspace/Users/pablekarn1@gmail.com/.bundle/LOC_001_Bundle/stage/files...
+Deploying resources...
+Updating deployment state...
+Deployment complete!

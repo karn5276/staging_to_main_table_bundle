@@ -41,7 +41,7 @@ targets:
 
   prod:
     workspace:
-      host: https://adb-prod-url
+      host: https://adb-7405609037194140.0.azuredatabricks.net
       root_path: /Workspace/Users/pablekarn1@gmail.com/.bundle/${bundle.name}/${bundle.target}
 
 
