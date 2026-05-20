@@ -1,0 +1,8 @@
+targets:
+  stage:
+    variables:
+      catalog: stage_catalog
+      schema: stage_schema
+      staging_table: staging_table
+      main_table: main_table
+      trigger_path: /Volumes/stage_catalog/stage_schema/trigger_vol/

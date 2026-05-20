@@ -1,0 +1,25 @@
+resources:
+  jobs:
+    load_job:
+      name: load_job_${bundle.target}
+
+      tasks:
+        - task_key: load_task
+          notebook_task:
+            notebook_path: ../../../src/jobs/load_Data.ipynb
+            base_parameters:
+              catalog: ${var.catalog}
+              schema: ${var.schema}
+              staging_table: ${var.staging_table}
+              main_table: ${var.main_table}
+              load_type: ${var.load_type}
+              trigger_path: ${var.trigger_path}
+
+      queue:
+        enabled: true
+      
+      schedule:
+        quartz_cron_expression: "0 */5 * * * ?"   # every 5 mins
+        timezone_id: "Asia/Kolkata"
+
+      performance_target: PERFORMANCE_OPTIMIZED

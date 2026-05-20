@@ -1,0 +1,11 @@
+targets:
+  stage:
+    permissions:
+      - user_name: pablekarn1@gmail.com
+        level: CAN_RUN
+      - user_name: pablekarn1@gmail.com
+        level: CAN_VIEW
+
+    presets:
+      name_prefix: stage_
+      # source_linked_deployment: false

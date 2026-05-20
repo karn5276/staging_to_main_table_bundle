@@ -1,0 +1,7 @@
+
+Workspace/AssetBundle/Databricks_Assets_Bundles/LOC_001_Bundle$ databricks bundle run load_job --target dev
+Run URL: https://adb-7405609037194140.0.azuredatabricks.net/?o=7405609037194140#job/217288641302414/run/193503391888326
+
+2026-05-20 06:26:53 "(dev pablekarn1)load_job_dev" RUNNING
+2026-05-20 06:27:17 "(dev pablekarn1)load_job_dev" TERMINATED SUCCESS
+No trigger file at : /Volumes/dev_catalog/dev_schema/trigger_vol/

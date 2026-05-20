@@ -1,0 +1,47 @@
+bundle:
+  name: LOC_001_Bundle
+  uuid: 2cda6e2c-8da6-4478-8718-c663a26a9c82
+
+# Global variable (optional)
+variables:
+  load_type:
+    default: append
+  # we have to declare variable first here then we can override/define it in another file
+  staging_table: {}
+  main_table: {}
+  catalog: {}
+  schema: {}
+  trigger_path: {}
+
+include:
+  - resources/ymls/jobs/*.yml
+  - src/env/*.yml
+  - resources/variable/*.yml
+
+permissions:
+  - user_name: pablekarn1@gmail.com
+    level: CAN_MANAGE
+
+
+targets:
+  dev:
+    default: true
+    workspace:
+      host: https://adb-7405609037194140.0.azuredatabricks.net
+      root_path: /Workspace/Users/pablekarn1@gmail.com/.bundle/${bundle.name}/${bundle.target}
+
+
+  stage:
+    workspace:
+      host: https://adb-7405609037194140.0.azuredatabricks.net
+      root_path: /Workspace/Users/pablekarn1@gmail.com/.bundle/${bundle.name}/${bundle.target}
+    permissions:
+      - user_name: pablekarn1@gmail.com
+        level: CAN_MANAGE
+
+  prod:
+    workspace:
+      host: https://adb-prod-url
+      root_path: /Workspace/Users/pablekarn1@gmail.com/.bundle/${bundle.name}/${bundle.target}
+
+

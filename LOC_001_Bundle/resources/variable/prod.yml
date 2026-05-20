@@ -1,0 +1,8 @@
+targets:
+  prod:
+    variables:
+      catalog: prod_catalog
+      schema: prod_schema
+      staging_table: staging_table
+      main_table: main_table
+      trigger_path: /Volumes/prod_catalog/prod_schema/trigger_vol/
