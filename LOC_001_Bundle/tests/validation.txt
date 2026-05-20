@@ -23,3 +23,22 @@ Workspace:
   Path: /Workspace/Users/pablekarn1@gmail.com/.bundle/LOC_001_Bundle/stage
 
 Validation OK!
+
+# prod
+
+/Workspace/AssetBundle/Databricks_Assets_Bundles/LOC_001_Bundle$ databricks bundle validate -t prod
+Name: LOC_001_Bundle
+Target: prod
+Workspace:
+  Host: https://adb-7405609037194140.0.azuredatabricks.net
+  User: pablekarn1@gmail.com
+  Path: /Workspace/Users/pablekarn1@gmail.com/.bundle/LOC_001_Bundle/prod
+
+Validation OK!
+
+
+
+
+
+
+

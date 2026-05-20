@@ -1,0 +1,47 @@
+# dev
+
+/Workspace/AssetBundle/Databricks_Assets_Bundles/LOC_001_Bundle$ databricks bundle summary -t dev
+Name: LOC_001_Bundle
+Target: dev
+Workspace:
+  Host: https://adb-7405609037194140.0.azuredatabricks.net
+  User: pablekarn1@gmail.com
+  Path: /Workspace/Users/pablekarn1@gmail.com/.bundle/LOC_001_Bundle/dev
+Resources:
+  Jobs:
+    load_job:
+      Name: (dev pablekarn1)load_job_dev
+      URL:  https://adb-7405609037194140.0.azuredatabricks.net/jobs/217288641302414
+
+
+# stage
+
+/Workspace/AssetBundle/Databricks_Assets_Bundles/LOC_001_Bundle$ databricks bundle summary -t stage
+Name: LOC_001_Bundle
+Target: stage
+Workspace:
+  Host: https://adb-7405609037194140.0.azuredatabricks.net
+  User: pablekarn1@gmail.com
+  Path: /Workspace/Users/pablekarn1@gmail.com/.bundle/LOC_001_Bundle/stage
+Resources:
+  Jobs:
+    load_job:
+      Name: stage_load_job_stage
+      URL:  https://adb-7405609037194140.0.azuredatabricks.net/jobs/280857901454836
+
+
+
+# prod
+
+/Workspace/AssetBundle/Databricks_Assets_Bundles/LOC_001_Bundle$ databricks bundle summary -t prod
+Name: LOC_001_Bundle
+Target: prod
+Workspace:
+  Host: https://adb-7405609037194140.0.azuredatabricks.net
+  User: pablekarn1@gmail.com
+  Path: /Workspace/Users/pablekarn1@gmail.com/.bundle/LOC_001_Bundle/prod
+Resources:
+  Jobs:
+    load_job:
+      Name: load_job_prod
+      URL:  https://adb-7405609037194140.0.azuredatabricks.net/jobs/627514498440368
